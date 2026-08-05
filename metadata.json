@@ -1,0 +1,6 @@
+{
+  "name": "Ilocos Norte College of Arts and Trades",
+  "description": "Official website prototype for Ilocos Norte College of Arts and Trades (INCAT) featuring Home, About Us, Announcements, Academic/TVL Offerings, Gallery, and Contact Us.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
